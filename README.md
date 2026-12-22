@@ -1,7 +1,8 @@
 ## Fork 同步记录 · 2026-12-22
 
 - 同步前的 Fork 提交为 [`40ca64550ef4cb708c3b49b0c68253d7751d4d33`](https://github.com/nfrechette/acl/commit/40ca64550ef4cb708c3b49b0c68253d7751d4d33)。
-- 当前基于正式发布版 v2.2.0，对应提交为 [`793c534d1b4cd9f6096e97cd050c36fb1a4bae92`](https://github.com/nfrechette/acl/commit/793c534d1b4cd9f6096e97cd050c36fb1a4bae92)。
+- 回溯版本采用正式发布版 v2.2.0，对应提交为 [`793c534d1b4cd9f6096e97cd050c36fb1a4bae92`](https://github.com/nfrechette/acl/commit/793c534d1b4cd9f6096e97cd050c36fb1a4bae92)。
+- 当前代码已同步至 nfrechette/acl 的 develop 分支提交 [`a029bc34fb41cf47ec155b2007a07c58b361e1b4`](https://github.com/nfrechette/acl/commit/a029bc34fb41cf47ec155b2007a07c58b361e1b4)。除本段记录外，文件内容与该提交一致。
 
 ----
 
@@ -63,6 +64,8 @@ Continuous integration tests a variety of platforms and configurations but it ge
 
 *  Windows VS2022: x86, x64, ARM64, ARM64EC
 *  Windows VS2026: x86, x64, ARM64, ARM64EC
+*  Windows MinGW-w64 GCC (MSYS2): x86, x64
+*  Windows MinGW-w64 Clang (MSYS2): x64
 *  Linux GCC 14+: x86, x64, ARMv7, ARM64
 *  Linux Clang 22+: x86, x64, ARMv7, ARM64
 *  OS X XCode 16+: ARM64
