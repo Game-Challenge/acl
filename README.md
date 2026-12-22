@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`40ca64550ef4cb708c3b49b0c68253d7751d4d33`](https://github.com/nfrechette/acl/commit/40ca64550ef4cb708c3b49b0c68253d7751d4d33)。
+- 当前基于正式发布版 v2.2.0，对应提交为 [`793c534d1b4cd9f6096e97cd050c36fb1a4bae92`](https://github.com/nfrechette/acl/commit/793c534d1b4cd9f6096e97cd050c36fb1a4bae92)。
+
+----
+
 <p align="center">
   <img src="./docs/images/acl_banner.jpg" alt="Animation Compression Library" width="720" />
 </p>
